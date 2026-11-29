@@ -5,7 +5,7 @@
 groups = ["default", "build", "checkstyle", "docs", "formatting", "release", "static-code-analysis", "test"]
 strategy = ["inherit_metadata"]
 lock_version = "4.5.1"
-content_hash = "sha256:23e5bf2f8ad14e8ab1e648401021cea190ee4733f4feae6a4e73f21c0cde22ed"
+content_hash = "sha256:3aa661d07690bd0a741d8242e665cf7f12dbf0922b789aafa449bd856ca6ef44"
 
 [[metadata.targets]]
 requires_python = ">=3.11"
@@ -557,7 +557,7 @@ files = [
 
 [[package]]
 name = "datamodel-code-generator"
-version = "0.104.0"
+version = "0.105.0"
 requires_python = ">=3.11"
 summary = "Datamodel Code Generator"
 groups = ["build"]
@@ -576,25 +576,25 @@ dependencies = [
     "typing-extensions<5,>=4.16",
 ]
 files = [
-    {file = "datamodel_code_generator-0.104.0-py3-none-any.whl", hash = "sha256:380809c4a5e031ab9a1acfa886cfc4177caba3309f18350f4cf5ea1e0939981c"},
-    {file = "datamodel_code_generator-0.104.0.tar.gz", hash = "sha256:74616eb1a6625c90ec1f6830f9a7a711706e9349c57c3955a8c26ad43d8643b2"},
+    {file = "datamodel_code_generator-0.105.0-py3-none-any.whl", hash = "sha256:e4b17f96f921af6a0527671cc700e9623fd2b0a6f9b7f4af4895ed00166574e8"},
+    {file = "datamodel_code_generator-0.105.0.tar.gz", hash = "sha256:6b879d21d04fa56b2a160f3a08c2d87f2ceacc79b6a9ba87d746c00dd78ce516"},
 ]
 
 [[package]]
 name = "datamodel-code-generator"
-version = "0.104.0"
+version = "0.105.0"
 extras = ["http"]
 requires_python = ">=3.11"
 summary = "Datamodel Code Generator"
 groups = ["build"]
 dependencies = [
     "certifi>=2026.10.19",
-    "datamodel-code-generator==0.104.0",
+    "datamodel-code-generator==0.105.0",
     "httpx>=0.24.1",
 ]
 files = [
-    {file = "datamodel_code_generator-0.104.0-py3-none-any.whl", hash = "sha256:380809c4a5e031ab9a1acfa886cfc4177caba3309f18350f4cf5ea1e0939981c"},
-    {file = "datamodel_code_generator-0.104.0.tar.gz", hash = "sha256:74616eb1a6625c90ec1f6830f9a7a711706e9349c57c3955a8c26ad43d8643b2"},
+    {file = "datamodel_code_generator-0.105.0-py3-none-any.whl", hash = "sha256:e4b17f96f921af6a0527671cc700e9623fd2b0a6f9b7f4af4895ed00166574e8"},
+    {file = "datamodel_code_generator-0.105.0.tar.gz", hash = "sha256:6b879d21d04fa56b2a160f3a08c2d87f2ceacc79b6a9ba87d746c00dd78ce516"},
 ]
 
 [[package]]
