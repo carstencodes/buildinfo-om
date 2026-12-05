@@ -4,8 +4,8 @@
 [metadata]
 groups = ["default", "build", "checkstyle", "docs", "formatting", "release", "static-code-analysis", "test"]
 strategy = ["inherit_metadata"]
-lock_version = "4.5.1"
-content_hash = "sha256:3aa661d07690bd0a741d8242e665cf7f12dbf0922b789aafa449bd856ca6ef44"
+lock_version = "4.6.0"
+content_hash = "sha256:e4a0f1387534e895cdbd0b734a45f55407508350eb55607a186d9ebf474b110c"
 
 [[metadata.targets]]
 requires_python = ">=3.11"
@@ -557,7 +557,7 @@ files = [
 
 [[package]]
 name = "datamodel-code-generator"
-version = "0.105.0"
+version = "0.108.0"
 requires_python = ">=3.11"
 summary = "Datamodel Code Generator"
 groups = ["build"]
@@ -569,32 +569,32 @@ dependencies = [
     "inflect<8,>=4.1",
     "isort<9,>=4.3.21; sys_platform != \"emscripten\"",
     "jinja2<4,>=2.10.1",
-    "pydantic!=2.10,!=2.10.1,!=2.10.2,<3,>=2; python_version < \"3.14\"",
+    "pydantic!=2.10,!=2.10.1,!=2.10.2,<3,>=2.8.2; python_version < \"3.14\"",
     "pydantic<3,>=2.12; python_version >= \"3.14\" and python_version < \"3.15\"",
     "pydantic<3,>=2.14; python_version >= \"3.15\"",
     "pyyaml>=6.0.1",
     "typing-extensions<5,>=4.16",
 ]
 files = [
-    {file = "datamodel_code_generator-0.105.0-py3-none-any.whl", hash = "sha256:e4b17f96f921af6a0527671cc700e9623fd2b0a6f9b7f4af4895ed00166574e8"},
-    {file = "datamodel_code_generator-0.105.0.tar.gz", hash = "sha256:6b879d21d04fa56b2a160f3a08c2d87f2ceacc79b6a9ba87d746c00dd78ce516"},
+    {file = "datamodel_code_generator-0.108.0-py3-none-any.whl", hash = "sha256:853fd1a0c5c94405962d3f954d4b5eacc1cf84e23c11b5695e6135168389748e"},
+    {file = "datamodel_code_generator-0.108.0.tar.gz", hash = "sha256:48eb358c61bc6f7086e07339797fbcfe4a5eed4c555bf8a4ed2d6cbdf7d7df26"},
 ]
 
 [[package]]
 name = "datamodel-code-generator"
-version = "0.105.0"
+version = "0.108.0"
 extras = ["http"]
 requires_python = ">=3.11"
 summary = "Datamodel Code Generator"
 groups = ["build"]
 dependencies = [
-    "certifi>=2026.10.19",
-    "datamodel-code-generator==0.105.0",
-    "httpx>=0.24.1",
+    "certifi>=2026.10.19; extra == \"http\"",
+    "datamodel-code-generator==0.108.0,~=0.108.0",
+    "httpx>=0.24.1; extra == \"http\"",
 ]
 files = [
-    {file = "datamodel_code_generator-0.105.0-py3-none-any.whl", hash = "sha256:e4b17f96f921af6a0527671cc700e9623fd2b0a6f9b7f4af4895ed00166574e8"},
-    {file = "datamodel_code_generator-0.105.0.tar.gz", hash = "sha256:6b879d21d04fa56b2a160f3a08c2d87f2ceacc79b6a9ba87d746c00dd78ce516"},
+    {file = "datamodel_code_generator-0.108.0-py3-none-any.whl", hash = "sha256:853fd1a0c5c94405962d3f954d4b5eacc1cf84e23c11b5695e6135168389748e"},
+    {file = "datamodel_code_generator-0.108.0.tar.gz", hash = "sha256:48eb358c61bc6f7086e07339797fbcfe4a5eed4c555bf8a4ed2d6cbdf7d7df26"},
 ]
 
 [[package]]
