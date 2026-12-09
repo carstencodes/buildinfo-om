@@ -5,7 +5,7 @@
 groups = ["default", "build", "checkstyle", "docs", "formatting", "release", "static-code-analysis", "test"]
 strategy = ["inherit_metadata"]
 lock_version = "4.6.0"
-content_hash = "sha256:e7d29781945b3447c18434467584a7cabf42e7182cd9ae9df14d37516348ede9"
+content_hash = "sha256:25f45d160d3b85f7bce4c33b2e99ae3027ba82a628cfa4ecdf62ce7db7dac71e"
 
 [[metadata.targets]]
 requires_python = ">=3.11"
@@ -557,7 +557,7 @@ files = [
 
 [[package]]
 name = "datamodel-code-generator"
-version = "0.109.0"
+version = "0.110.0"
 requires_python = ">=3.11"
 summary = "Datamodel Code Generator"
 groups = ["build"]
@@ -576,25 +576,25 @@ dependencies = [
     "typing-extensions<5,>=4.16",
 ]
 files = [
-    {file = "datamodel_code_generator-0.109.0-py3-none-any.whl", hash = "sha256:02a2ab7eda1ce45575cb3fd480ce3aa065c1087995b7a5a7a2b306b914b6f3ec"},
-    {file = "datamodel_code_generator-0.109.0.tar.gz", hash = "sha256:240a3528c3c948937a5e09048b4d8035d66705af30d660bf16380a3e0910a71f"},
+    {file = "datamodel_code_generator-0.110.0-py3-none-any.whl", hash = "sha256:3cb2dba4d57bebfd718b71e6bcc82ad55ba6c9a9bdbe89a7a8bf1bfe9b380095"},
+    {file = "datamodel_code_generator-0.110.0.tar.gz", hash = "sha256:06c9ee97fae828f42171f42833a1d7ff3af6456fc8a0e8cc6bbd18fc63943a96"},
 ]
 
 [[package]]
 name = "datamodel-code-generator"
-version = "0.109.0"
+version = "0.110.0"
 extras = ["http"]
 requires_python = ">=3.11"
 summary = "Datamodel Code Generator"
 groups = ["build"]
 dependencies = [
     "certifi>=2026.10.19; extra == \"http\"",
-    "datamodel-code-generator==0.109.0,~=0.109.0",
+    "datamodel-code-generator==0.110.0,~=0.110.0",
     "httpx>=0.24.1; extra == \"http\"",
 ]
 files = [
-    {file = "datamodel_code_generator-0.109.0-py3-none-any.whl", hash = "sha256:02a2ab7eda1ce45575cb3fd480ce3aa065c1087995b7a5a7a2b306b914b6f3ec"},
-    {file = "datamodel_code_generator-0.109.0.tar.gz", hash = "sha256:240a3528c3c948937a5e09048b4d8035d66705af30d660bf16380a3e0910a71f"},
+    {file = "datamodel_code_generator-0.110.0-py3-none-any.whl", hash = "sha256:3cb2dba4d57bebfd718b71e6bcc82ad55ba6c9a9bdbe89a7a8bf1bfe9b380095"},
+    {file = "datamodel_code_generator-0.110.0.tar.gz", hash = "sha256:06c9ee97fae828f42171f42833a1d7ff3af6456fc8a0e8cc6bbd18fc63943a96"},
 ]
 
 [[package]]
